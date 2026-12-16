@@ -1,0 +1,1 @@
+(function(a){'use strict';var b=a['MH_LAWS'];if(!b)throw new Error('[MH_RATES]\x2000-laws.gen.js\x20가\x20먼저\x20로드돼야\x20합니다.');var c=0x7eb,d='2027-01-01';function e(){return{'year':c,'updatedAt':d,'source':b['TAX_CONFIG_FLAT_DEFAULT']['source']};}a['MH_RATES']=Object['freeze']({'BASIS_YEAR':c,'AS_OF':d,'lawAsOf':e});}(typeof globalThis!=='undefined'?globalThis:this));
